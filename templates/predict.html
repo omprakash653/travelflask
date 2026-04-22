@@ -1,0 +1,89 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<div class="form-container">
+    <h2>Enter Customer Details</h2>
+
+    <form action="/predict" method="POST">
+
+        <input type="number" name="Age" placeholder="Age" required>
+
+        <select name="TypeofContact">
+            <option>Self Enquiry</option>
+            <option>Company Invited</option>
+        </select>
+
+        <select name="CityTier">
+            <option>1</option>
+            <option>2</option>
+            <option>3</option>
+        </select>
+
+        <input type="number" name="DurationOfPitch" placeholder="Pitch Duration">
+
+        <select name="Occupation">
+            <option>Salaried</option>
+            <option>Small Business</option>
+            <option>Large Business</option>
+            <option>Free Lancer</option>
+        </select>
+
+        <select name="Gender">
+            <option>Male</option>
+            <option>Female</option>
+        </select>
+
+        <input type="number" name="NumberOfFollowups" placeholder="Followups">
+
+        <select name="ProductPitched">
+            <option>Basic</option>
+            <option>Standard</option>
+            <option>Deluxe</option>
+            <option>Super Deluxe</option>
+            <option>King</option>
+        </select>
+
+        <select name="PreferredPropertyStar">
+            <option>3</option>
+            <option>4</option>
+            <option>5</option>
+        </select>
+
+        <select name="MaritalStatus">
+            <option>Unmarried</option>
+            <option>Married</option>
+            <option>Divorced</option>
+        </select>
+
+        <input type="number" name="NumberOfTrips" placeholder="Trips">
+
+        <select name="Passport">
+            <option>0</option>
+            <option>1</option>
+        </select>
+
+        <input type="number" name="PitchSatisfactionScore" placeholder="Satisfaction Score">
+
+        <select name="OwnCar">
+            <option>0</option>
+            <option>1</option>
+        </select>
+
+        <select name="Designation">
+            <option>Executive</option>
+            <option>Manager</option>
+            <option>Senior Manager</option>
+            <option>AVP</option>
+            <option>VP</option>
+        </select>
+
+        <input type="number" name="MonthlyIncome" placeholder="Income">
+        <input type="number" name="TotalVisiting" placeholder="Total Visiting">
+
+        <button type="submit" class="btn">Predict</button>
+
+    </form>
+</div>
+
+{% endblock %}

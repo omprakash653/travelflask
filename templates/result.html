@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<div class="result-box">
+
+    {% if prediction == 1 %}
+        <h2 class="success">✅ Product WILL BE TAKEN</h2>
+    {% else %}
+        <h2 class="error">❌ Product WILL NOT BE TAKEN</h2>
+    {% endif %}
+
+    {% if probability %}
+        <p class="prob">Probability: {{ probability }}</p>
+    {% endif %}
+
+    <a href="/predict-page" class="btn">Try Again</a>
+
+</div>
+
+{% endblock %}

@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>ML App</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<nav class="navbar">
+    <div class="logo">ML Predictor</div>
+    <ul>
+        <li><a href="/">Home</a></li>
+        <li><a href="/predict-page">Prediction</a></li>
+        <li><a href="/view-data">View Data</a></li>  <!-- NEW -->
+    </ul>
+</nav>
+
+<div class="content">
+    {% block content %}{% endblock %}
+</div>
+
+</body>
+</html>
